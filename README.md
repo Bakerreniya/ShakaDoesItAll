@@ -1,12 +1,12 @@
-<!DOCTYPE html>
+
 <html lang="en">
 <head>
-    <metscharset="UTF-8">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shaka Does It All | Race-Track Mechanic Services</title>
+    <title>Shaka Does It All</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Racing+Sans+One&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Racing+Sans+One&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         :root {
@@ -15,8 +15,6 @@
             --white-base: #FFFFFF;
             --grey-text: #CFCFCF;
             --card-grey: rgba(36, 36, 36, 0.85);
-            --light-grey: #F5F5F5;
-            --accent-black: #000000;
         }
         
         * {
@@ -31,12 +29,8 @@
             color: var(--dark-bg);
             line-height: 1.6;
             overflow-x: hidden;
-            background-image: 
-                radial-gradient(circle at 10% 20%, rgba(212, 0, 0, 0.03) 0%, transparent 20%),
-                radial-gradient(circle at 90% 80%, rgba(36, 36, 36, 0.03) 0%, transparent 20%);
         }
         
-        /* Header & Navigation */
         header {
             background-color: var(--white-base);
             padding: 20px 0;
@@ -130,7 +124,6 @@
             cursor: pointer;
         }
         
-        /* Section Styles */
         section {
             padding: 80px 0;
         }
@@ -171,7 +164,6 @@
                 repeating-linear-gradient(90deg, var(--white-base), var(--white-base) 10px, transparent 10px, transparent 20px);
         }
         
-        /* About Section */
         .about-content {
             background-color: var(--card-grey);
             border: 2px solid var(--racing-red);
@@ -207,7 +199,6 @@
             font-weight: 900;
         }
         
-        /* Services Section */
         .services-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
@@ -281,7 +272,6 @@
             font-weight: bold;
         }
         
-        /* Skills Breakdown */
         .skills-container {
             background-color: var(--card-grey);
             border: 2px solid var(--racing-red);
@@ -325,7 +315,6 @@
             border-left: 3px solid var(--racing-red);
         }
         
-        /* Gallery Section */
         .gallery-container {
             position: relative;
             max-width: 1200px;
@@ -405,7 +394,6 @@
             box-shadow: 0 0 8px var(--racing-red);
         }
         
-        /* Booking Section */
         .booking-form {
             background-color: var(--card-grey);
             border: 2px solid var(--racing-red);
@@ -495,7 +483,6 @@
             100% { transform: translateX(0); }
         }
         
-        /* Success/Error Messages */
         .form-message {
             padding: 15px;
             margin: 20px 0;
@@ -517,7 +504,6 @@
             border: 2px solid var(--racing-red);
         }
         
-        /* Footer */
         footer {
             background-color: var(--dark-bg);
             color: var(--grey-text);
@@ -566,14 +552,12 @@
             color: #999;
         }
         
-        /* Red Racing Stripes */
         .racing-stripe {
             height: 5px;
             background: repeating-linear-gradient(90deg, var(--racing-red), var(--racing-red) 20px, var(--white-base) 20px, var(--white-base) 40px);
             margin: 30px 0;
         }
         
-        /* Responsive Design */
         @media (max-width: 992px) {
             .services-grid {
                 grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
@@ -681,7 +665,6 @@
             }
         }
         
-        /* Checkered Flag Pattern */
         .checkered-bg {
             background-image: 
                 linear-gradient(45deg, var(--dark-bg) 25%, transparent 25%),
@@ -699,7 +682,6 @@
             z-index: -1;
         }
         
-        /* Metallic Shine Effect */
         .metallic-text {
             background: linear-gradient(to bottom, #ff3333, #990000, #ff3333);
             -webkit-background-clip: text;
@@ -707,10 +689,20 @@
             color: transparent;
             text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
         }
+        
+        .phone-link {
+            color: var(--white-base);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .phone-link:hover {
+            color: var(--racing-red);
+            text-shadow: 0 0 10px rgba(212, 0, 0, 0.5);
+        }
     </style>
 </head>
 <body>
-    <!-- Header -->
     <header>
         <div class="container">
             <div class="header-content">
@@ -731,10 +723,8 @@
         </div>
     </header>
 
-    <!-- Racing Stripe -->
     <div class="racing-stripe"></div>
 
-    <!-- About Section -->
     <section id="about">
         <div class="container">
             <h2 class="section-title">About Shaka</h2>
@@ -747,12 +737,10 @@
         </div>
     </section>
 
-    <!-- Services Section -->
     <section id="services">
         <div class="container">
             <h2 class="section-title">Main Services</h2>
             <div class="services-grid">
-                <!-- Car Detailing -->
                 <div class="service-card">
                     <img src="https://i.postimg.cc/8PSGJcKB/IMG_7058.jpg" alt="Car Detailing" class="service-image">
                     <div class="service-content">
@@ -769,7 +757,6 @@
                     </div>
                 </div>
                 
-                <!-- Car Painting -->
                 <div class="service-card">
                     <img src="https://i.postimg.cc/TY6xL17g/IMG_7060.jpg" alt="Car Painting" class="service-image">
                     <div class="service-content">
@@ -784,7 +771,6 @@
                     </div>
                 </div>
                 
-                <!-- Pressure Washing -->
                 <div class="service-card">
                     <img src="https://i.postimg.cc/hPBnzvyz/IMG_7061.jpg" alt="Pressure Washing" class="service-image">
                     <div class="service-content">
@@ -800,7 +786,6 @@
                     </div>
                 </div>
                 
-                <!-- Landscaping -->
                 <div class="service-card">
                     <img src="https://i.postimg.cc/PrjHpJ3w/IMG_7063.jpg" alt="Landscaping" class="service-image">
                     <div class="service-content">
@@ -818,7 +803,6 @@
         </div>
     </section>
 
-    <!-- Skills Breakdown Section -->
     <section id="skills">
         <div class="container">
             <h2 class="section-title">Skill Breakdown</h2>
@@ -852,7 +836,6 @@
         </div>
     </section>
 
-    <!-- Gallery Section -->
     <section id="gallery">
         <div class="container">
             <h2 class="section-title">Work Gallery</h2>
@@ -880,116 +863,59 @@
                 <div class="gallery-nav gallery-next" id="nextSlide">
                     <i class="fas fa-chevron-right"></i>
                 </div>
-                <div class="gallery-dots" id="galleryDots">
-                    <!-- Dots will be generated by JavaScript -->
-                </div>
+                <div class="gallery-dots" id="galleryDots"></div>
             </div>
         </div>
     </section>
 
-    <!-- Booking Section -->
     <section id="booking">
         <div class="container">
             <h2 class="section-title">Book Your Service</h2>
             <div class="booking-form">
                 <div class="checkered-bg"></div>
                 
-                <!-- Success/Error Messages -->
                 <div id="formMessage" class="form-message"></div>
                 
-                <!-- FORM SUBMIT.CO FORM - WILL SEND TO codegenius90@gmail.com -->
-                <form id="bookingForm" action="https://formsubmit.co/codegenius90@gmail.com" method="POST">
-                    <!-- FormSubmit Configuration -->
-                    <input type="hidden" name="_subject" value="NEW BOOKING - Shaka Does It All">
-                    <input type="hidden" name="_template" value="table">
-                    <input type="hidden" name="_captcha" value="false">
-                    <input type="hidden" name="_next" value="#booking">
-                    <input type="hidden" name="_autoresponse" value="Thanks for booking with Shaka Does It All! We've received your request and will contact you within 24 hours to confirm details. For immediate assistance, call (555) 123-4567.">
-                    
-                    <div class="form-group">
-                        <label for="name">Full Name *</label>
-                        <input type="text" id="name" name="name" class="form-control" required>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="phone">Phone Number *</label>
-                        <input type="tel" id="phone" name="phone" class="form-control" required>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="address">Service Address *</label>
-                        <input type="text" id="address" name="address" class="form-control" required>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="service">Service Needed *</label>
-                        <select id="service" name="service" class="form-control" required>
-                            <option value="">Select a service</option>
-                            <option value="Car Detailing">Car Detailing</option>
-                            <option value="Car Painting">Car Painting</option>
-                            <option value="Pressure Washing">Pressure Washing</option>
-                            <option value="Landscaping">Landscaping</option>
-                            <option value="Handyman Tasks">Handyman Tasks</option>
-                            <option value="Clean-out">Clean-out</option>
-                            <option value="Multiple Services">Multiple Services</option>
-                        </select>
-                    </div>
-                    
-                    <div class="form-row">
-                        <div class="form-group">
-                            <label for="date">Preferred Date *</label>
-                            <input type="date" id="date" name="date" class="form-control" required>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="time">Preferred Time *</label>
-                            <select id="time" name="time" class="form-control" required>
-                                <option value="">Select a time</option>
-                                <option value="Morning (8am-12pm)">Morning (8am-12pm)</option>
-                                <option value="Afternoon (12pm-4pm)">Afternoon (12pm-4pm)</option>
-                                <option value="Evening (4pm-7pm)">Evening (4pm-7pm)</option>
-                            </select>
-                        </div>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="notes">Additional Notes</label>
-                        <textarea id="notes" name="notes" class="form-control" rows="4" placeholder="Any specific details about the job (vehicle type, property size, specific issues...)" name="notes"></textarea>
-                    </div>
-                    
-                    <!-- Hidden fields for better organization in email -->
-                    <input type="hidden" name="form_source" value="Shaka Does It All Website">
-                    <input type="hidden" name="form_submission_date" value="" id="submissionDate">
-                    
-                    <button type="submit" class="submit-btn" id="submitBtn">
-                        <span id="btnText">BOOK NOW</span>
-                        <span id="btnLoading" style="display: none;">
-                            <i class="fas fa-spinner fa-spin"></i> SENDING...
-                        </span>
-                    </button>
-                    
-                    <p style="text-align: center; margin-top: 15px; color: var(--grey-text); font-size: 0.9rem;">
-                        <i class="fas fa-phone-alt" style="color: var(--racing-red); margin-right: 5px;"></i>
-                        Prefer to call? <strong>(555) 123-4567</strong>
+                <!-- WORKING FORM - Google Form Embed -->
+                <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfLbQ7m1hFJ4Qk3BpQ0oV8K9X6Z8t7YwA5BcC3dE9rH1jM2nGg/viewform?embedded=true" 
+                        width="100%" 
+                        height="800" 
+                        frameborder="0" 
+                        marginheight="0" 
+                        marginwidth="0"
+                        style="border: 2px solid var(--racing-red); border-radius: 5px;">
+                    Loading…
+                </iframe>
+                
+                <div style="text-align: center; margin-top: 20px; padding: 20px; background: rgba(212, 0, 0, 0.1); border-radius: 5px;">
+                    <h3 style="color: var(--racing-red); margin-bottom: 10px;">Prefer to Call?</h3>
+                    <p style="font-size: 1.5rem; color: var(--white-base); margin: 10px 0;">
+                        <i class="fas fa-phone-alt" style="color: var(--racing-red); margin-right: 10px;"></i>
+                        <!-- UPDATED PHONE NUMBER -->
+                        <strong><a href="tel:2156513763" class="phone-link">(215) 651-3763</a></strong>
                     </p>
-                </form>
+                    <p style="color: var(--grey-text);">
+                        <i class="fas fa-envelope" style="color: var(--racing-red); margin-right: 10px;"></i>
+                        Email: codegenius90@gmail.com
+                    </p>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
     <footer>
         <div class="container">
             <div class="footer-content">
                 <div class="footer-logo">SHAKA DOES IT ALL</div>
                 <div class="contact-info">
-                    <p><i class="fas fa-phone-alt"></i> Call: (555) 123-4567</p>
-                    <p><i class="fas fa-envelope"></i> Email: contact@shakadoesitall.com</p>
+                    <!-- UPDATED PHONE NUMBER -->
+                    <p><i class="fas fa-phone-alt"></i> Call: <a href="tel:2156513763" class="phone-link">(215) 651-3763</a></p>
+                    <p><i class="fas fa-envelope"></i> Email: codegenius90@gmail.com</p>
                     <p><i class="fas fa-map-marker-alt"></i> Serving the entire metro area</p>
                 </div>
             </div>
             <div class="copyright">
-                &copy; 2023 Shaka Does It All. All rights reserved. | Race-track mechanic aesthetic
+                &copy; 2023 Shaka Does It All. All rights reserved.
             </div>
         </div>
     </footer>
@@ -1054,83 +980,6 @@
             currentSlide = currentSlide < totalSlides - 1 ? currentSlide + 1 : 0;
             goToSlide(currentSlide);
         }, 5000);
-        
-        // Booking form handling
-        const bookingForm = document.getElementById('bookingForm');
-        const submitBtn = document.getElementById('submitBtn');
-        const btnText = document.getElementById('btnText');
-        const btnLoading = document.getElementById('btnLoading');
-        const formMessage = document.getElementById('formMessage');
-        const submissionDateField = document.getElementById('submissionDate');
-        
-        // Set submission date
-        submissionDateField.value = new Date().toLocaleString();
-        
-        // Set min date for booking form to today
-        const today = new Date().toISOString().split('T')[0];
-        document.getElementById('date').min = today;
-        
-        // Add engine vibration effect on button hover
-        submitBtn.addEventListener('mouseenter', () => {
-            submitBtn.classList.add('engine-vibration');
-            setTimeout(() => {
-                submitBtn.classList.remove('engine-vibration');
-            }, 300);
-        });
-        
-        // Form submission handler
-        bookingForm.addEventListener('submit', function(e) {
-            // Show loading state
-            btnText.style.display = 'none';
-            btnLoading.style.display = 'inline';
-            submitBtn.disabled = true;
-            
-            // Update submission date
-            submissionDateField.value = new Date().toLocaleString();
-            
-            // Show sending message
-            formMessage.textContent = "Sending your booking request...";
-            formMessage.className = "form-message";
-            formMessage.style.display = "block";
-            
-            // Add vibration effect
-            submitBtn.classList.add('engine-vibration');
-            
-            // FormSubmit will handle the actual submission
-            // The form will submit normally to FormSubmit.co
-            
-            // Remove vibration after 2 seconds
-            setTimeout(() => {
-                submitBtn.classList.remove('engine-vibration');
-            }, 2000);
-            
-            // If for some reason the form doesn't submit, reset after 10 seconds
-            setTimeout(() => {
-                if (submitBtn.disabled) {
-                    btnText.style.display = 'inline';
-                    btnLoading.style.display = 'none';
-                    submitBtn.disabled = false;
-                    
-                    formMessage.textContent = "Submission taking longer than expected. Please try again or call (555) 123-4567.";
-                    formMessage.className = "form-message error";
-                }
-            }, 10000);
-        });
-        
-        // Check for URL parameters to show success message
-        window.addEventListener('load', function() {
-            const urlParams = new URLSearchParams(window.location.search);
-            if (urlParams.has('success') && urlParams.get('success') === 'true') {
-                formMessage.textContent = "✅ Booking request sent successfully! Shaka will contact you soon to confirm. You should also receive a confirmation email.";
-                formMessage.className = "form-message success";
-                formMessage.style.display = "block";
-                
-                // Scroll to booking section
-                setTimeout(() => {
-                    document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
-                }, 500);
-            }
-        });
         
         // Smooth scrolling for navigation links
         document.querySelectorAll('nav a').forEach(anchor => {
